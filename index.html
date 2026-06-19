@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divulga Pão - Franquia de Publicidade em Saco de Pão</title>
+    <meta name="description" content="Fature alto ajudando empresas locais a anunciarem no saco de pão. Modelo 100% testado, baixo investimento e alta margem de lucro.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container navbar-container">
+            <div class="logo">
+                <i class="fa-solid fa-bread-slice logo-icon"></i>
+                <span class="logo-text">Divulga <span class="logo-highlight">Pão</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#oportunidade">Oportunidade</a>
+                <a href="#como-funciona">Como Funciona</a>
+                <a href="#investimento">Investimento</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#depoimentos">Depoimentos</a>
+            </nav>
+            <a href="#home" class="btn btn-primary nav-cta">Falar com Consultor</a>
+            <button class="mobile-menu-btn" aria-label="Abrir Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-menu">
+        <a href="#oportunidade" class="mobile-link">Oportunidade</a>
+        <a href="#como-funciona" class="mobile-link">Como Funciona</a>
+        <a href="#investimento" class="mobile-link">Investimento</a>
+        <a href="#diferenciais" class="mobile-link">Diferenciais</a>
+        <a href="#depoimentos" class="mobile-link">Depoimentos</a>
+        <a href="#home" class="btn btn-primary mobile-cta">Quero ser Franqueado</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-custom">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>A Microfranquia que mais cresce no Brasil</span>
+                </div>
+                <h1 class="hero-title">
+                    Fature alto ajudando empresas locais a entrarem na mesa de <span class="text-gradient">milhares de famílias</span>.
+                </h1>
+                <p class="hero-subtitle">
+                    Abra sua Franquia Divulga Pão na sua cidade com investimento simulado a partir de R$ 9.900. Modelo 100% testado, ecológico e operado de casa.
+                </p>
+                <div class="hero-features">
+                    <div class="feat-item">
+                        <i class="fa-solid fa-house-laptop"></i>
+                        <span>100% Home Office</span>
+                    </div>
+                    <div class="feat-item">
+                        <i class="fa-solid fa-percent"></i>
+                        <span>Alta Margem (+45%)</span>
+                    </div>
+                    <div class="feat-item">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>100% Ecológico</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Lead Form Card -->
+            <div class="hero-form-card">
+                <div class="form-header">
+                    <h3>Abra seu Próprio Negócio</h3>
+                    <p>Preencha os dados e receba o plano de faturamento em 5 minutos.</p>
+                </div>
+                <form id="lead-form" class="form-body">
+                    <div class="form-group">
+                        <label for="name"><i class="fa-regular fa-user"></i> Nome Completo</label>
+                        <input type="text" id="name" required placeholder="Ex: João Silva">
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fa-regular fa-envelope"></i> E-mail Corporativo</label>
+                        <input type="email" id="email" required placeholder="Ex: joao@empresa.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</label>
+                        <input type="tel" id="whatsapp" required placeholder="Ex: (11) 99999-9999">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">Cidade</label>
+                            <input type="text" id="city" required placeholder="Ex: São Paulo">
+                        </div>
+                        <div class="form-group">
+                            <label for="state">UF</label>
+                            <input type="text" id="state" required placeholder="SP" maxlength="2">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="capital">Capital para Investimento</label>
+                        <select id="capital" required>
+                            <option value="" disabled selected>Selecione uma faixa...</option>
+                            <option value="9900">R$ 9.900 a R$ 15.000</option>
+                            <option value="15000">R$ 15.000 a R$ 25.000</option>
+                            <option value="25000">Mais de R$ 25.000</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block btn-submit">
+                        Quero Apresentação Comercial <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <span class="form-disclaimer"><i class="fa-solid fa-lock"></i> Seus dados estão 100% seguros e confidenciais.</span>
+                </form>
+                <div id="form-success" class="form-success-message hidden">
+                    <i class="fa-solid fa-circle-check success-icon"></i>
+                    <h4>Apresentação Enviada!</h4>
+                    <p>Enviamos os dados e a simulação de lucro diretamente no seu e-mail e WhatsApp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oportunidade Section -->
+    <section class="oportunidade-section" id="oportunidade">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">Mídia Inovadora e Sustentável</span>
+                <h2 class="section-title">Onde está a atenção do seu cliente logo pela manhã?</h2>
+                <p class="section-subtitle">
+                    Panfletos vão direto para o lixo. Anúncios na internet são ignorados ou bloqueados. Mas o saco de pão vai direto para o centro da mesa das famílias.
+                </p>
+            </div>
+            
+            <div class="oportunidade-grid">
+                <!-- Tradicional Card -->
+                <div class="oportunidade-card card-tradicional">
+                    <div class="card-badge badge-red">Mídia Tradicional</div>
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-trash-can"></i></div>
+                    <h3>Dispersão e Desperdício</h3>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-xmark text-danger"></i> Alta rejeição por ser invasiva</li>
+                        <li><i class="fa-solid fa-xmark text-danger"></i> 90% dos panfletos vão direto para o lixo</li>
+                        <li><i class="fa-solid fa-xmark text-danger"></i> Alto custo de impressão e panfletagem</li>
+                        <li><i class="fa-solid fa-xmark text-danger"></i> Não possui apelo ecológico ou social</li>
+                    </ul>
+                </div>
+                
+                <!-- Product Mockup Center -->
+                <div class="product-showcase">
+                    <div class="product-ring"></div>
+                    <img src="assets/mockup_saco_pao.png" alt="Saco de Pão Divulga Pão personalizado" class="product-img">
+                </div>
+
+                <!-- Divulga Pão Card -->
+                <div class="oportunidade-card card-divulgapao">
+                    <div class="card-badge badge-purple">Mídia Divulga Pão</div>
+                    <div class="card-icon-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>Eficiência e Retenção</h3>
+                    <ul class="card-list">
+                        <li><i class="fa-solid fa-check text-success"></i> 100% de taxa de visualização na mesa</li>
+                        <li><i class="fa-solid fa-check text-success"></i> Permanece em média 3 dias na residência</li>
+                        <li><i class="fa-solid fa-check text-success"></i> Impacta diretamente até 4 pessoas por saco</li>
+                        <li><i class="fa-solid fa-check text-success"></i> Ecológico, biodegradável e sem desperdício</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona Section -->
+    <section class="como-funciona-section" id="como-funciona">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">Simples de Operar</span>
+                <h2 class="section-title">O Modelo em 4 Etapas Rápidas</h2>
+                <p class="section-subtitle">Você não precisa ter experiência em marketing. Nós fornecemos todo o suporte e ferramentas.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">1</div>
+                    <div class="timeline-content">
+                        <h3>Treinamento & Implantação</h3>
+                        <p>Você passa por nossa capacitação completa de vendas, abordagem a anunciantes locais e credenciamento de padarias.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">2</div>
+                    <div class="timeline-content">
+                        <h3>Venda de Anúncios</h3>
+                        <p>Com nosso material comercial premium e suporte, você comercializa os espaços publicitários do saquinho para comércios locais.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">3</div>
+                    <div class="timeline-content">
+                        <h3>Criação & Impressão</h3>
+                        <p>Nossa agência interna de design cria as artes dos seus anunciantes gratuitamente. Produzimos os sacos com papel certificado FSC e tinta atóxica.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">4</div>
+                    <div class="timeline-content">
+                        <h3>Distribuição Gratuita</h3>
+                        <p>Os sacos de pão cheios de anúncios são distribuídos gratuitamente nas padarias credenciadas da sua cidade, gerando buzz e vendas imediatas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Números e Prova Section -->
+    <section class="numeros-section">
+        <div class="container">
+            <div class="numeros-grid">
+                <div class="numero-item">
+                    <span class="numero-val" data-target="150">+0</span>
+                    <span class="numero-label">Franqueados Ativos</span>
+                </div>
+                <div class="numero-item">
+                    <span class="numero-val" data-target="10">+0</span>
+                    <span class="numero-label">Milhões de Embalagens</span>
+                </div>
+                <div class="numero-item">
+                    <span class="numero-val" data-target="120">+0</span>
+                    <span class="numero-label">Mil Visualizações/Tiragem</span>
+                </div>
+                <div class="numero-item">
+                    <span class="numero-val" data-target="100">0%</span>
+                    <span class="numero-label">Material Ecológico</span>
+                </div>
+            </div>
+            
+            <div class="media-logos">
+                <p>Nossa Mídia nas Grandes Mídias:</p>
+                <div class="logos-wrapper">
+                    <span><i class="fa-solid fa-newspaper"></i> Pequenas Empresas & Grandes Negócios</span>
+                    <span><i class="fa-solid fa-chart-line"></i> Revista Exame</span>
+                    <span><i class="fa-solid fa-globe"></i> Portal G1</span>
+                    <span><i class="fa-solid fa-tv"></i> Estadão</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investimento Section -->
+    <section class="investimento-section" id="investimento">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">Valores Transparentes</span>
+                <h2 class="section-title">Modelos de Negócio Adaptados à Sua Região</h2>
+                <p class="section-subtitle">Escolha o plano ideal de acordo com o tamanho da sua cidade e potencial de mercado.</p>
+            </div>
+            
+            <div class="investimento-grid">
+                <!-- Bronze Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Plano Bronze</h3>
+                        <span class="plan-sub">Cidades até 50 mil hab.</span>
+                        <div class="plan-price">R$ 9.900</div>
+                        <span class="plan-payback">Payback: 3 a 5 meses</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Território Exclusivo</li>
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Plataforma de Gestão</li>
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Suporte de Criação de Artes</li>
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Treinamento Operacional</li>
+                    </ul>
+                    <a href="#home" class="btn btn-secondary btn-block">Solicitar Região</a>
+                </div>
+
+                <!-- Prata Plan (Popular Highlighted) -->
+                <div class="plan-card featured">
+                    <div class="card-ribbon">Mais Vendido</div>
+                    <div class="plan-header">
+                        <h3>Plano Prata</h3>
+                        <span class="plan-sub">Cidades até 120 mil hab.</span>
+                        <div class="plan-price">R$ 14.900</div>
+                        <span class="plan-payback">Payback: 4 a 6 meses</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Território Exclusivo Expandido</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Plataforma de Gestão Completa</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Suporte Prioritário de Criação</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Treinamento Comercial Avançado</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Kit Inicial de Vendas Físico</li>
+                    </ul>
+                    <a href="#home" class="btn btn-primary btn-block">Solicitar Região</a>
+                </div>
+
+                <!-- Ouro Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Plano Ouro</h3>
+                        <span class="plan-sub">Cidades até 250 mil hab.</span>
+                        <div class="plan-price">R$ 19.900</div>
+                        <span class="plan-payback">Payback: 5 a 8 meses</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Território Metropolitano</li>
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Plataforma de Gestão Completa</li>
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Agência de Criação VIP</li>
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Mentoria Mensal com Fundadores</li>
+                        <li><i class="fa-solid fa-circle-check text-primary"></i> Encontro de Franqueados VIP</li>
+                    </ul>
+                    <a href="#home" class="btn btn-secondary btn-block">Solicitar Região</a>
+                </div>
+            </div>
+            
+            <div class="simulator-card">
+                <div class="simulator-info">
+                    <h4>Simulador de Lucro Rápido</h4>
+                    <p>Arrastar a barra simula a venda de espaços e mostra a previsão de lucro por tiragem.</p>
+                </div>
+                <div class="simulator-inputs">
+                    <div class="slider-group">
+                        <div class="slider-labels">
+                            <span>Espaços Vendidos (por Saco)</span>
+                            <span id="spaces-value">12 / 22</span>
+                        </div>
+                        <input type="range" id="spaces-slider" min="6" max="22" value="12" step="1">
+                    </div>
+                    <div class="result-box">
+                        <span class="result-label">Lucro Estimado/Mês</span>
+                        <span class="result-val" id="profit-value">R$ 6.200,00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais Section -->
+    <section class="diferenciais-section" id="diferenciais">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">Tudo que Você Precisa</span>
+                <h2 class="section-title">Por que Escolher a Divulga Pão?</h2>
+                <p class="section-subtitle">Diferenciais estratégicos estruturados para acelerar seu faturamento e dar total segurança.</p>
+            </div>
+            
+            <div class="diferenciais-grid">
+                <div class="dif-card">
+                    <div class="dif-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Região Exclusiva</h3>
+                    <p>Contrato juridicamente seguro garantindo exclusividade de atuação na região acordada.</p>
+                </div>
+                <div class="dif-card">
+                    <div class="dif-icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>Criação das Artes</h3>
+                    <p>Você não gasta tempo com design. Nossa equipe de publicidade cria todos os anúncios para você.</p>
+                </div>
+                <div class="dif-card">
+                    <div class="dif-icon"><i class="fa-solid fa-box-open"></i></div>
+                    <h3>Kit Comercial Físico</h3>
+                    <p>Folders de apresentação, camisas polo, mostruário impresso e tudo para te dar postura profissional desde o dia 1.</p>
+                </div>
+                <div class="dif-card">
+                    <div class="dif-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Tecnologia Integrada</h3>
+                    <p>Plataforma de gestão financeira, contratos digitais rápidos e relatórios automatizados para os clientes.</p>
+                </div>
+                <div class="dif-card">
+                    <div class="dif-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Treinamento Completo</h3>
+                    <p>Método de vendas passo a passo, abordagem infalível para padarias e scripts de negociação.</p>
+                </div>
+                <div class="dif-card">
+                    <div class="dif-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Sustentabilidade Real</h3>
+                    <p>Papel biodegradável certificado, cola ecológica e tintas atóxicas sem poluição.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="depoimentos-section" id="depoimentos">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tagline">Casos de Sucesso</span>
+                <h2 class="section-title">Quem Já Lucra com a Divulga Pão</h2>
+                <p class="section-subtitle">Depoimentos reais de empreendedores que transformaram suas vidas com nosso modelo.</p>
+            </div>
+            
+            <div class="depoimentos-carousel">
+                <div class="dep-card">
+                    <p class="dep-text">"Comprei a franquia para minha cidade e no segundo mês já bati minha primeira meta de faturamento. A facilidade de fechar contratos com a metodologia deles é surreal."</p>
+                    <div class="dep-user">
+                        <div class="dep-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <div class="dep-user-info">
+                            <h4>Maurício Reis</h4>
+                            <span>Franqueado Itatiba - SP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dep-card">
+                    <p class="dep-text">"Trabalhava em multinacional e queria ter mais tempo para meus filhos. O modelo home-office da Divulga Pão me permitiu flexibilidade e ótimos ganhos mensais."</p>
+                    <div class="dep-user">
+                        <div class="dep-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                        <div class="dep-user-info">
+                            <h4>Juliana Mello</h4>
+                            <span>Franqueada Maringá - PR</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dep-card">
+                    <p class="dep-text">"O suporte na criação das artes faz toda a diferença. Consigo focar 100% no comercial e atender meus clientes locais de forma profissional e escalável."</p>
+                    <div class="dep-user">
+                        <div class="dep-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <div class="dep-user-info">
+                            <h4>André Santos</h4>
+                            <span>Franqueado Petrolina - PE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container faq-container">
+            <div class="section-header text-center">
+                <span class="section-tagline">Tire Suas Dúvidas</span>
+                <h2 class="section-title">Perguntas Frequentes</h2>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Preciso de um escritório comercial?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não. O modelo da Divulga Pão é 100% estruturado para Home Office. Você gerencia as vendas da sua casa e vai às ruas apenas para fechar negócios com anunciantes locais e credenciar as padarias.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Como as padarias são convencionadas?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>As padarias recebem as embalagens ecológicas de forma totalmente gratuita. Como o saco de pão é um insumo de custo fixo alto para elas, as padarias aceitam a parceria com extrema facilidade.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quem cria a arte dos anúncios dos clientes?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A agência interna da Divulga Pão é responsável por criar, diagramar e finalizar todas as artes publicitárias. Você só nos envia as informações e imagens coletadas com o anunciante.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Qual o tempo de retorno do investimento (Payback)?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Em média, nossos franqueados recuperam o valor da taxa de franquia entre o 3º e 6º mês de operação, variando de acordo com o tamanho da praça e dedicação do franqueado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final Section -->
+    <section class="cta-final-section" id="contato">
+        <div class="container text-center">
+            <h2 class="cta-title">Sua cidade ainda está disponível?</h2>
+            <p class="cta-subtitle">Garanta a exclusividade da sua região antes que outro empreendedor faça primeiro.</p>
+            <div class="cta-actions">
+                <a href="#home" class="btn btn-light btn-lg">Preencher Formulário</a>
+                <a href="https://wa.me/5511999999999?text=Quero%20saber%20se%20minha%20cidade%20esta%20disponivel%20para%20Divulga%20Pao" target="_blank" class="btn btn-whatsapp btn-lg">
+                    <i class="fa-brands fa-whatsapp"></i> Falar com Consultor
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <i class="fa-solid fa-bread-slice"></i>
+                <span>Divulga <span class="logo-highlight">Pão</span></span>
+            </div>
+            <p class="footer-copy">&copy; 2026 Divulga Pão Franquias Ltda. Todos os direitos reservados. CNPJ: 00.000.000/0001-00</p>
+            <div class="footer-terms">
+                <a href="#">Termos de Uso</a>
+                <a href="#">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
